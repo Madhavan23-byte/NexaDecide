@@ -1,0 +1,29 @@
+{
+    "Marketing": {
+        "source_url": "https://docs.google.com/spreadsheets/d/1ZAb2DWV1Cc1LTqzu3WDcR6tDwz3c3vkW4tlNhFIczkI/edit?usp=sharing",
+        "source_type": "Public CSV / Google Sheets",
+        "last_saved_on": "2026-06-06 16:35:10",
+        "last_sync_on": "2026-06-06 16:57:00",
+        "last_sync_status": "Synced and retrained successfully",
+        "last_rows_fetched": 1000,
+        "last_quality_score": 100.0
+    },
+    "HR": {
+        "source_url": "https://docs.google.com/spreadsheets/d/1c2j1EhOxicABisH59LzJ9VJ4GP4ZPRI8t0d7INqCaxo/edit?usp=sharing",
+        "source_type": "Public CSV / Google Sheets",
+        "last_saved_on": "2026-06-06 17:03:23",
+        "last_sync_on": "2026-06-06 17:03:31",
+        "last_sync_status": "Synced and retrained successfully",
+        "last_rows_fetched": 1000,
+        "last_quality_score": 100.0
+    },
+    "Project Management": {
+        "source_url": "https://docs.google.com/spreadsheets/d/1ftQOpkWXmdkU4bsgj_zNOKfU-GjpFGAmajfBYCDuN6k/edit?usp=sharing",
+        "source_type": "Public CSV / Google Sheets",
+        "last_saved_on": "2026-06-06 17:08:33",
+        "last_sync_on": "2026-06-06 17:08:47",
+        "last_sync_status": "Synced and retrained successfully",
+        "last_rows_fetched": 1000,
+        "last_quality_score": 100.0
+    }
+}
