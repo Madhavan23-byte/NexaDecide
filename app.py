@@ -258,6 +258,32 @@ st.markdown(
         section[data-testid="stSidebar"] * {
             color: #dbeafe !important;
         }
+         
+        /* Force sidebar visible in deployed Streamlit app */
+section[data-testid="stSidebar"] {
+    display: block !important;
+    visibility: visible !important;
+    min-width: 300px !important;
+    width: 300px !important;
+    max-width: 300px !important;
+    transform: translateX(0px) !important;
+    left: 0 !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    display: block !important;
+    visibility: visible !important;
+}
+
+[data-testid="stSidebarContent"] {
+    display: block !important;
+    visibility: visible !important;
+}
+
+[data-testid="collapsedControl"] {
+    display: block !important;
+    visibility: visible !important;
+}
 
         .sidebar-brand {
             background: rgba(13, 20, 40, 0.82);
